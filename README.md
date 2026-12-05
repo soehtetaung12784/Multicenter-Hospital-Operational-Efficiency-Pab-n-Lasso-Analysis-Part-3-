@@ -72,16 +72,21 @@ A reproducible Python pipeline evaluating **hospital bed utilization, Pabón Las
 ## Publication Figures
 
 ### Enhanced Pabón Lasso Model with Constant ALOS Reference Lines
-![Pabón Lasso Model with ALOS Lines](figures/Figure_3_Pabon_Lasso_With_ALOS_Lines.png)
+![Pabón Lasso Model with ALOS Lines] <img width="4050" height="2700" alt="Figure_3_Pabon_Lasso_With_ALOS_Lines" src="https://github.com/user-attachments/assets/095f72d0-3315-4521-91da-3090a0f98535" />
+
+
 
 ### Classic Pabón Lasso Operational Efficiency Quadrants
-![Classic Pabón Lasso](figures/Figure_1_Pabon_Lasso.png)
+![Classic Pabón Lasso] <img width="3900" height="2550" alt="Figure_1_Pabon_Lasso" src="https://github.com/user-attachments/assets/e14e8d1c-0b54-45a8-a346-933391f80960" />
+
 
 ### Monthly Bed Occupancy Rate (BOR) Trends (Jan–Dec 2026)
-![Monthly BOR Trends](figures/Figure_2_Monthly_BOR_Trends.png)
+![Monthly BOR Trends] <img width="4500" height="3750" alt="Figure_2_Monthly_BOR_Trends" src="https://github.com/user-attachments/assets/9f46b624-9af3-4d89-9c1a-57d58556a116" />
+
 
 ### Economic & Department Resource Utilization Efficiency
-![Economic and Department Efficiency](figures/Figure_4_Economic_and_Department_Efficiency.png)
+![Economic and Department Efficiency] <img width="4800" height="2040" alt="Figure_4_Economic_and_Department_Efficiency" src="https://github.com/user-attachments/assets/a4599162-c277-4ef6-a922-37f8d1ea3b9c" />
+
 
 ---
 
